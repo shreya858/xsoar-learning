@@ -1,0 +1,1 @@
+My XSOAR + CI/CD learning notes
